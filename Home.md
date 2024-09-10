@@ -6,7 +6,7 @@ Bem vindo à Wiki do projeto de Analise de Chat ao vivo para o Youtube do DaVInt
 
 ***
 
-Equipe
+## Equipe
 
 * Isabel Harb Manssour
 * Milene Silveira
