@@ -57,6 +57,8 @@ pip install requests python-dateutil pytz
 3. author: Autor da mensagem.
 4. message: Conteúdo da mensagem.
 
+<img width="572" alt="Captura de Tela 2024-09-10 às 13 33 58" src="https://github.com/user-attachments/assets/3ddbcc1d-2e90-4097-9617-b1a836f5f704">
+
 ### Exemplo de uso:
 
 
