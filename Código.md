@@ -17,7 +17,7 @@ O script main.py foi desenvolvido para interagir com a API do YouTube e obter e 
 * Bibliotecas:
 1. requests: Para fazer requisições HTTP à API do YouTube.
 2. dateutil.parser: Para fazer parsing de informações de data e hora.
-3.  pytz: Para gerenciamento de fuso horário.
+3. pytz: Para gerenciamento de fuso horário.
 4. json: Para manipulação de dados JSON.
 5. time: Para funções relacionadas ao tempo.
 ### Instale as bibliotecas necessárias usando:
@@ -37,24 +37,26 @@ pip install requests python-dateutil pytz
 
 * get_live_details()
 * Propósito: Busca detalhes de uma transmissão ao vivo, em particular o activeLiveChatId e o actualStartTime.
-* Parâmetros: Nenhum.
 * Retorna:
-* activeLiveChatId: O ID do chat ao vivo ativo.
-* actualStartTime: A hora de início da transmissão ao vivo em UTC.
-* Uso:
+1. activeLiveChatId: O ID do chat ao vivo ativo.
+2. actualStartTime: A hora de início da transmissão ao vivo em UTC.
+
+### Exemplo de uso:
 
 
 > live_chat_id, live_start_time = get_live_details()
 > get_chat_messages(live_chat_id, live_start_time_utc)
 * Propósito: Obtém mensagens do chat ao vivo e calcula o tempo decorrido desde o início da transmissão para cada mensagem.
 * Parâmetros:
-* live_chat_id: O ID do chat ao vivo ativo.
-* live_start_time_utc: A hora de início da transmissão ao vivo em UTC.
-* Retorna: Uma lista de dicionários, cada um contendo:
-* id: ID da mensagem.
-* time_elapsed: Tempo decorrido desde o início da transmissão.
-* author: Autor da mensagem.
-* message: Conteúdo da mensagem.
+1. live_chat_id: O ID do chat ao vivo ativo.
+2. live_start_time_utc: A hora de início da transmissão ao vivo em UTC.
+
+* Retorna uma lista de dicionários, cada um contendo:
+1. id: ID da mensagem.
+2. time_elapsed: Tempo decorrido desde o início da transmissão.
+3. author: Autor da mensagem.
+4. message: Conteúdo da mensagem.
+
 ### Exemplo de uso:
 
 
